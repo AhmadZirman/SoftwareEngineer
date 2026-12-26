@@ -63,7 +63,7 @@
         {
           "value": "opus",
           "label": "Opus 5.5",
-          "description": "Best for everyday, complex tasks",
+          "description": "For complex work and everyday tasks",
           "resolvedModel": "claude-opus-5-5",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
@@ -77,7 +77,7 @@
         {
           "value": "sonnet",
           "label": "Sonnet 5.5",
-          "description": "Efficient for routine tasks",
+          "description": "Most efficient for simpler tasks",
           "resolvedModel": "claude-sonnet-5-5",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [

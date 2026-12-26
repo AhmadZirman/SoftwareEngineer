@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "62496145575d68db",
+        "id": "a2c31d28fbed6c6e",
         "type": "tabs",
         "children": [
           {
-            "id": "fd0d57dfb1dd671c",
+            "id": "baf725b109b9857c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3 Semester/P3/Frontend/React.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "React"
+              "title": "New tab"
             }
           }
         ]
@@ -99,7 +95,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3 Semester/DSA/DSA Lectures.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +113,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "3 Semester/DSA/DSA Lectures.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +155,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "3 Semester/DSA/DSA Lectures.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -181,9 +174,7 @@
                   "openTabs": [
                     {
                       "tabId": "tab-1798293448739-b3g5n7c",
-                      "conversationId": null,
-                      "draftModel": "opus",
-                      "providerId": "claude"
+                      "conversationId": "conv-1798293496962-vl40lr9zx"
                     }
                   ],
                   "activeTabId": "tab-1798293448739-b3g5n7c",
@@ -216,10 +207,10 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "1fd0b36e39d6cd4c",
+  "active": "baf725b109b9857c",
   "lastOpenFiles": [
-    "3 Semester/DSA/Exercises/Lecture 3 Exercises.md",
     "3 Semester/P3/Frontend/React.md",
+    "3 Semester/DSA/Exercises/Lecture 3 Exercises.md",
     "3 Semester/P3/Frontend",
     "3 Semester/P3",
     "3 Semester/SU/Slides/SD07 - Functions.pdf",
