@@ -169,13 +169,39 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "1fd0b36e39d6cd4c",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1798293448739-b3g5n7c",
+                      "conversationId": null,
+                      "draftModel": "opus",
+                      "providerId": "claude"
+                    }
+                  ],
+                  "activeTabId": "tab-1798293448739-b3g5n7c",
+                  "expandedTitleTabIds": [
+                    "tab-1798293448739-b3g5n7c"
+                  ]
+                }
+              },
+              "icon": "bot",
+              "title": "Claudian"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 391.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -186,10 +212,11 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "realclaudian:Open Claudian": false
     }
   },
-  "active": "fd0d57dfb1dd671c",
+  "active": "1fd0b36e39d6cd4c",
   "lastOpenFiles": [
     "3 Semester/DSA/Exercises/Lecture 3 Exercises.md",
     "3 Semester/P3/Frontend/React.md",
