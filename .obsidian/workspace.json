@@ -11,10 +11,17 @@
             "id": "baf725b109b9857c",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "3 Semester/DSA/Notes/Lecture 4.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Lecture 4"
             }
           }
         ]
@@ -192,7 +199,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 391.5
+    "width": 416.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -207,8 +214,11 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "9eee040bf2a833ad",
+  "active": "baf725b109b9857c",
   "lastOpenFiles": [
+    "3 Semester/DSA/Notes/Lecture 3.md",
+    "3 Semester/DSA/Notes/Lecture 2.md",
+    "3 Semester/DSA/Notes/Lecture 1.md",
     "3 Semester/DSA.zip",
     "3 Semester/P3/Frontend/React.md",
     "3 Semester/DSA/Exercises/Lecture 3 Exercises.md",
@@ -226,7 +236,6 @@
     "3 Semester/OOP/Slides/Session 8 - Error Handling with Exceptions.pdf",
     "3 Semester/OOP/Slides/Session 8 - Enums.pdf",
     "3 Semester/OOP/Slides/Session 7 - Software Testing.pdf",
-    "3 Semester/OOP/Slides/Session 6 - Object Class.pdf",
     "3 Semester/OOP/Exam/2025 Solution/src/SearchStrategy.md",
     "3 Semester/OOP/Exam/2025 Solution/src/TextBook.md",
     "3 Semester/OOP/Exam/2025 Solution/src/SearchByTitle.md",
@@ -242,8 +251,6 @@
     "3 Semester/DSA/Notes/Lecture 7.md",
     "3 Semester/DSA/Notes/Lecture 6.md",
     "3 Semester/DSA/Notes/Lecture 5.md",
-    "3 Semester/DSA/Notes/Lecture 4.md",
-    "3 Semester/DSA/Exercises/Lecture 2 Exercises.md",
-    "3 Semester/DSA/Exercises/Lecture 1 Exercises.md"
+    "3 Semester/DSA/Notes/Lecture 4.md"
   ]
 }
