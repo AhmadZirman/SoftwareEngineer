@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3 Semester/DSA/Notes/Lecture 4.md",
+                "file": "3 Semester/DSA/Notes/Lecture 7.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Lecture 4"
+              "title": "Lecture 7"
             }
           }
         ]
@@ -216,6 +216,9 @@
   },
   "active": "baf725b109b9857c",
   "lastOpenFiles": [
+    "3 Semester/DSA/Notes/Lecture 6.md",
+    "3 Semester/DSA/Notes/Lecture 5.md",
+    "3 Semester/DSA/Notes/Lecture 4.md",
     "3 Semester/DSA/Notes/Lecture 3.md",
     "3 Semester/DSA/Notes/Lecture 2.md",
     "3 Semester/DSA/Notes/Lecture 1.md",
@@ -248,9 +251,6 @@
     "3 Semester/OOP/Exam/2025 Solution/src/DuplicateBookException.md",
     "3 Semester/OOP/Exam/2025 Solution/src/BookLocation.md",
     "3 Semester/OOP/Exam/2025 Solution/src/Book.md",
-    "3 Semester/DSA/Notes/Lecture 7.md",
-    "3 Semester/DSA/Notes/Lecture 6.md",
-    "3 Semester/DSA/Notes/Lecture 5.md",
-    "3 Semester/DSA/Notes/Lecture 4.md"
+    "3 Semester/DSA/Notes/Lecture 7.md"
   ]
 }
